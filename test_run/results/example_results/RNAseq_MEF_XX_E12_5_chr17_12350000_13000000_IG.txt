@@ -1,0 +1,3 @@
+chr	start	end	name	strand	cov_SNP_min	RPSM_min	I_score	I_ratio	tag
+chr17	12682405	12769706	Igf2r	-	302	1353.37	307.992	0.945	MAT
+chr17	12741310	12859884	Airn	+	276	156.82	-94.189	0.15	PAT

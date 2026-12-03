@@ -1,0 +1,1 @@
+chr	start	end	name	strand	cov_SNP_min	RPSM_min	S_score	S_ratio	tag

@@ -1,0 +1,8 @@
+chr	name	for_c1_locus_impr_score	for_c2_locus_impr_score	rev_c1_locus_impr_score	rev_c2_locus_impr_score	for_c1_locus_strain_score	for_c2_locus_strain_score	rev_c1_locus_strain_score	rev_c2_locus_strain_score	I_score_mock	S_score_mock
+chr17	Igf2r	-307.992	307.992	-307.992	307.992	-307.992	307.992	307.992	-307.992	0	0
+chr17	Airn	94.189	-104.353	307.992	-203.056	94.189	-104.353	-307.992	203.056	0	0
+chr17	Mrpl18	3.686	-0.598	-4.266	2.836	3.686	-0.598	4.266	-2.836	0	0
+chr17	Tcp1	35.145	-21.855	-35.289	31.289	35.145	-21.855	35.289	-31.289	0	0
+chr17	Acat3	24.975	-13.669	-31.52	26.55	24.975	-13.669	31.52	-26.55	0	0
+chr17	Acat2	-5.818	3.017	11.165	-13.861	-5.818	3.017	-11.165	13.861	0	0
+chr17	Wtap	8.372	-7.53	-12.012	8.278	8.372	-7.53	12.012	-8.278	0	0

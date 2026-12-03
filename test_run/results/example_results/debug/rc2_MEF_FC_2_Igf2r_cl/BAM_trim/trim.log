@@ -1,0 +1,72 @@
+----parameter information----
+./test_run/samples/MEF_FC_2_Igf2r_cl.bam
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug/rc2_MEF_FC_2_Igf2r_cl
+./
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug/annotation/snps_overlapping_annotation.bed
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug/annotation/snps_overlapping_annotation_list.txt
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug/annotation
+./test_run/results//2015_05_26_MEF_CF_1_Igf2r_cl_MEF_CF_2_Igf2r_cl_MEF_FC_1_Igf2r_cl_MEF_FC_2_Igf2r_cl_RefSeq_annotation_Igf2r_cl.bed_1_1/debug/rc2_MEF_FC_2_Igf2r_cl/BAM_trim
+.//scripts
+----------------------------
+intersect SNPs overlapping annotation with reads overlapping SNPs
+
+real	0m1.826s
+user	0m1.782s
+sys	0m0.009s
+
+real	0m0.467s
+user	0m0.539s
+sys	0m0.030s
+create bedfile for reads overlapping snps
+
+real	0m0.257s
+user	0m0.312s
+sys	0m0.007s
+intersect reads overlapping SNPs with SNPs overlapping annotation (for bed files)
+
+real	0m0.225s
+user	0m0.301s
+sys	0m0.025s
+divide reads overlapping SNPs in annotation into reads covering one SNP and reads covering multiple SNPs
+
+real	0m0.066s
+user	0m0.058s
+sys	0m0.002s
+create uniq.sam file by joining
+
+real	0m0.098s
+user	0m0.130s
+sys	0m0.016s
+join file containing information about the multiple SNPs a read overlaps with the original sam file.
+
+real	0m0.463s
+user	0m0.513s
+sys	0m0.019s
+create mult.sam using the perl script bamtrim.pl
+
+real	0m0.094s
+user	0m0.088s
+sys	0m0.006s
+convert uniq.sam/mult.sam into .bam files
+[samopen] SAM header is present: 66 sequences.
+
+real	0m0.419s
+user	0m0.405s
+sys	0m0.008s
+[samopen] SAM header is present: 66 sequences.
+
+real	0m0.051s
+user	0m0.046s
+sys	0m0.001s
+create trimmed.bam by merging mult.bam and uniq.bam
+
+real	0m0.457s
+user	0m0.444s
+sys	0m0.008s
+sort trimmed.bam
+
+real	0m0.414s
+user	0m0.400s
+sys	0m0.009s

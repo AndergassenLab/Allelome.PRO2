@@ -1,0 +1,34 @@
+Read counts:
+Total reads in forward cross replicate 1:	140667
+Total reads in forward cross replicate 2:	145102
+Total reads in reverse cross replicate 1:	156151
+Total reads in reverse cross replicate 2:	153995
+Number of reads overlapping at least one SNP in forward cross replicate 1:	19302
+Number of reads overlapping at least one SNP in forward cross replicate 2:	18840
+Number of reads overlapping at least one SNP in reverse cross replicate 1:	22012
+Number of reads overlapping at least one SNP in reverse cross replicate 2:	21057
+
+SNP history:
+Covered SNPs present in 1 of the 4 crosses:	168
+Covered SNPs present in 2 of the 4 crosses:	144
+Covered SNPs present in 3 of the 4 crosses:	225
+Covered SNPs present in 4 of the 4 crosses:	532
+Total SNP number:	3461
+SNP number overlapping with the annotation file:	2673
+SNP number of forward cross replicate 1 covered by a minimum of 1 reads or junctions:	715
+SNP number of forward cross replicate 2 covered by a minimum of 1 reads or junctions:	809
+SNP number of reverse cross replicate 1 covered by a minimum of 1 reads or junctions:	797
+SNP number of reverse cross replicate 2 covered by a minimum of 1 reads or junctions:	746
+SNP number of forward cross replicate 1 covered by a minimum of 1 reads (splice junctions hits removed):	682
+SNP number of forward cross replicate 2 covered by a minimum of 1 reads (splice junctions hits removed):	637
+SNP number of reverse cross replicate 1 covered by a minimum of 1 reads (splice junctions hits removed):	749
+SNP number of reverse cross replicate 2 covered by a minimum of 1 reads (splice junctions hits removed):	695
+SNP number after merging forward cross replicate 1 & forward cross replicate 2 (full join):	795
+SNP number after merging forward cross replicate 1, forward cross replicate 2 & reverse cross replicate 1 (full join):	887
+SNP number after merging forward cross replicate 1, forward cross replicate 2, reverse cross replicate 1 & reverse cross replicate 2 (full join):	924
+Final SNP number after counting the SNPs for each strain (removing wrong SNPs):	924
+
+Cutoffs:
+FDR score cutoff for loci:	0.1
+FDR score cutoff for SNPs:	0.6
+Minimum amount of reads needed for a locus to be called biallelic:	11
